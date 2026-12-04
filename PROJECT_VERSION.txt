@@ -1,0 +1,6 @@
+Final report-aligned source package
+Top module: scheduler_top
+Automatic adaptive mode: auto_adapt=1
+Thresholds: DL_TH=6, STARVE_TH=12, SJ_TH=4
+Clock constraint: 20 ns (50 MHz)
+Primary system-level verification: scheduler_workload_tb
